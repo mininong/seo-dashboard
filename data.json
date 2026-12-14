@@ -1,18 +1,18 @@
 {
     "kpi": {
         "current": {
-            "clicks": "2,200",
-            "impressions": "47,541",
+            "clicks": "2,203",
+            "impressions": "48,011",
             "position": "6.5"
         },
         "previous": {
-            "clicks": "1,149",
-            "impressions": "25,569",
+            "clicks": "1,160",
+            "impressions": "25,723",
             "position": "7.7"
         },
         "changes": {
-            "clicks": 91.5,
-            "impressions": 85.9,
+            "clicks": 89.9,
+            "impressions": 86.6,
             "position": 18.5
         }
     },
@@ -20,23 +20,23 @@
         "top_gainer": {
             "name": "Dr Pataraporn Sirampuch Retina Oculoplastic Specialist",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-pataraporn-sirampuch-retina-oculoplastic-specialist",
-            "current_clicks": 89,
+            "current_clicks": 93,
             "prev_clicks": 0,
-            "growth": 89,
-            "current_pos": 3.5,
+            "growth": 93,
+            "current_pos": 3.4,
             "prev_pos": 0
         },
         "summary_text": "อาจารย์ Dr Pataraporn Sirampuch Retina Oculoplastic Specialist มียอดคนเข้าชมพุ่งสูงสุดในไตรมาสนี้"
     },
     "charts": {
         "clicksTrend": [
-            880,
-            1320,
-            1100,
-            1760,
-            1540,
-            1980,
-            2200
+            881,
+            1321,
+            1101,
+            1762,
+            1542,
+            1982,
+            2203
         ],
         "positionTrend": [
             7.5,
@@ -48,7 +48,7 @@
             6.5
         ],
         "devices": [
-            1650,
+            1652,
             440,
             110
         ]
@@ -57,46 +57,46 @@
         {
             "name": "Anun Vongthongsri",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/anun-vongthongsri",
-            "current_clicks": 244,
-            "prev_clicks": 255,
-            "growth": -11,
+            "current_clicks": 240,
+            "prev_clicks": 258,
+            "growth": -18,
             "current_pos": 4.6,
             "prev_pos": 4.5
         },
         {
             "name": "Yanin Suwan",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/yanin-suwan",
-            "current_clicks": 153,
-            "prev_clicks": 103,
-            "growth": 50,
-            "current_pos": 5.5,
+            "current_clicks": 149,
+            "prev_clicks": 105,
+            "growth": 44,
+            "current_pos": 5.4,
             "prev_pos": 6.0
         },
         {
             "name": "Nawat Watanachai",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/nawat-watanachai",
-            "current_clicks": 121,
-            "prev_clicks": 101,
-            "growth": 20,
-            "current_pos": 5.1,
-            "prev_pos": 4.2
+            "current_clicks": 122,
+            "prev_clicks": 100,
+            "growth": 22,
+            "current_pos": 5.0,
+            "prev_pos": 4.3
         },
         {
             "name": "Pornchai Mahaisavariya Oculoplastic Surgeon",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/pornchai-mahaisavariya-oculoplastic-surgeon",
-            "current_clicks": 108,
-            "prev_clicks": 96,
-            "growth": 12,
+            "current_clicks": 110,
+            "prev_clicks": 95,
+            "growth": 15,
             "current_pos": 4.9,
-            "prev_pos": 4.6
+            "prev_pos": 4.7
         },
         {
             "name": "Dr Pataraporn Sirampuch Retina Oculoplastic Specialist",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-pataraporn-sirampuch-retina-oculoplastic-specialist",
-            "current_clicks": 89,
+            "current_clicks": 93,
             "prev_clicks": 0,
-            "growth": 89,
-            "current_pos": 3.5,
+            "growth": 93,
+            "current_pos": 3.4,
             "prev_pos": 0
         },
         {
@@ -111,20 +111,20 @@
         {
             "name": "Dr Sasi Yaisawang",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-sasi-yaisawang",
-            "current_clicks": 80,
+            "current_clicks": 81,
             "prev_clicks": 0,
-            "growth": 80,
+            "growth": 81,
             "current_pos": 4.1,
             "prev_pos": 0
         },
         {
             "name": "Pornpattana Vichitvejpaisal",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/pornpattana-vichitvejpaisal",
-            "current_clicks": 80,
-            "prev_clicks": 102,
-            "growth": -22,
+            "current_clicks": 78,
+            "prev_clicks": 104,
+            "growth": -26,
             "current_pos": 4.1,
-            "prev_pos": 3.9
+            "prev_pos": 4.0
         },
         {
             "name": "Wiwan Sansanayudh",
@@ -138,18 +138,18 @@
         {
             "name": "Vivat Komolsuradej",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/vivat-komolsuradej",
-            "current_clicks": 66,
+            "current_clicks": 67,
             "prev_clicks": 54,
-            "growth": 12,
+            "growth": 13,
             "current_pos": 6.6,
-            "prev_pos": 5.7
+            "prev_pos": 5.8
         },
         {
             "name": "Ophthalmologists",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists",
-            "current_clicks": 61,
+            "current_clicks": 65,
             "prev_clicks": 0,
-            "growth": 61,
+            "growth": 65,
             "current_pos": 7.9,
             "prev_pos": 0
         },
@@ -165,11 +165,11 @@
         {
             "name": "Sakchai Chaikitja",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/sakchai-chaikitja",
-            "current_clicks": 53,
-            "prev_clicks": 0,
-            "growth": 53,
-            "current_pos": 5.4,
-            "prev_pos": 0
+            "current_clicks": 50,
+            "prev_clicks": 3,
+            "growth": 47,
+            "current_pos": 5.2,
+            "prev_pos": 8.3
         },
         {
             "name": "Anun Vongthongsri",
@@ -177,18 +177,18 @@
             "current_clicks": 47,
             "prev_clicks": 35,
             "growth": 12,
-            "current_pos": 6.9,
+            "current_pos": 7.0,
             "prev_pos": 9.7
         },
         {
             "name": "Dr Sarisa Tangkhunchaisaeng",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-sarisa-tangkhunchaisaeng",
             "current_clicks": 47,
-            "prev_clicks": 15,
-            "growth": 32,
-            "current_pos": 4.8,
-            "prev_pos": 3.5
+            "prev_clicks": 17,
+            "growth": 30,
+            "current_pos": 4.6,
+            "prev_pos": 4.0
         }
     ],
-    "lastUpdated": "13/12/2026 00:00"
+    "lastUpdated": "14/12/2026 00:00"
 }
