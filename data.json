@@ -1,18 +1,18 @@
 {
     "kpi": {
         "current": {
-            "clicks": "2,263",
-            "impressions": "50,449",
+            "clicks": "2,273",
+            "impressions": "50,990",
             "position": "6.5"
         },
         "previous": {
-            "clicks": "1,200",
+            "clicks": "1,202",
             "impressions": "25,833",
             "position": "7.7"
         },
         "changes": {
-            "clicks": 88.6,
-            "impressions": 95.3,
+            "clicks": 89.1,
+            "impressions": 97.4,
             "position": 18.5
         }
     },
@@ -20,9 +20,9 @@
         "top_gainer": {
             "name": "Dr Pataraporn Sirampuch Retina Oculoplastic Specialist",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-pataraporn-sirampuch-retina-oculoplastic-specialist",
-            "current_clicks": 103,
+            "current_clicks": 104,
             "prev_clicks": 0,
-            "growth": 103,
+            "growth": 104,
             "current_pos": 3.5,
             "prev_pos": 0
         },
@@ -30,13 +30,13 @@
     },
     "charts": {
         "clicksTrend": [
-            905,
-            1357,
-            1131,
-            1810,
-            1584,
-            2036,
-            2263
+            909,
+            1363,
+            1136,
+            1818,
+            1591,
+            2045,
+            2273
         ],
         "positionTrend": [
             7.5,
@@ -48,8 +48,8 @@
             6.5
         ],
         "devices": [
-            1697,
-            452,
+            1704,
+            454,
             113
         ]
     },
@@ -57,18 +57,18 @@
         {
             "name": "Anun Vongthongsri",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/anun-vongthongsri",
-            "current_clicks": 243,
-            "prev_clicks": 262,
-            "growth": -19,
+            "current_clicks": 242,
+            "prev_clicks": 260,
+            "growth": -18,
             "current_pos": 4.6,
             "prev_pos": 4.5
         },
         {
             "name": "Yanin Suwan",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/yanin-suwan",
-            "current_clicks": 138,
+            "current_clicks": 139,
             "prev_clicks": 116,
-            "growth": 22,
+            "growth": 23,
             "current_pos": 5.7,
             "prev_pos": 5.9
         },
@@ -76,8 +76,8 @@
             "name": "Nawat Watanachai",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/nawat-watanachai",
             "current_clicks": 115,
-            "prev_clicks": 107,
-            "growth": 8,
+            "prev_clicks": 109,
+            "growth": 6,
             "current_pos": 5.0,
             "prev_pos": 4.5
         },
@@ -85,18 +85,27 @@
             "name": "Pornchai Mahaisavariya Oculoplastic Surgeon",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/pornchai-mahaisavariya-oculoplastic-surgeon",
             "current_clicks": 113,
-            "prev_clicks": 92,
-            "growth": 21,
-            "current_pos": 4.9,
+            "prev_clicks": 93,
+            "growth": 20,
+            "current_pos": 5.0,
             "prev_pos": 4.7
         },
         {
             "name": "Dr Pataraporn Sirampuch Retina Oculoplastic Specialist",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-pataraporn-sirampuch-retina-oculoplastic-specialist",
-            "current_clicks": 103,
+            "current_clicks": 104,
             "prev_clicks": 0,
-            "growth": 103,
+            "growth": 104,
             "current_pos": 3.5,
+            "prev_pos": 0
+        },
+        {
+            "name": "Dr Somsiri Sukavatcharin Retina Uveitis Specialist",
+            "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-somsiri-sukavatcharin-retina-uveitis-specialist",
+            "current_clicks": 93,
+            "prev_clicks": 0,
+            "growth": 93,
+            "current_pos": 4.0,
             "prev_pos": 0
         },
         {
@@ -109,67 +118,58 @@
             "prev_pos": 0
         },
         {
-            "name": "Dr Somsiri Sukavatcharin Retina Uveitis Specialist",
-            "url": "https://www.bangkokeyehospital.com/ophthalmologists/dr-somsiri-sukavatcharin-retina-uveitis-specialist",
-            "current_clicks": 91,
+            "name": "Ophthalmologists",
+            "url": "https://www.bangkokeyehospital.com/ophthalmologists",
+            "current_clicks": 80,
             "prev_clicks": 0,
-            "growth": 91,
-            "current_pos": 4.0,
+            "growth": 80,
+            "current_pos": 8.1,
             "prev_pos": 0
         },
         {
             "name": "Pornpattana Vichitvejpaisal",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/pornpattana-vichitvejpaisal",
-            "current_clicks": 82,
-            "prev_clicks": 104,
-            "growth": -22,
+            "current_clicks": 80,
+            "prev_clicks": 106,
+            "growth": -26,
             "current_pos": 4.0,
             "prev_pos": 4.0
         },
         {
-            "name": "Ophthalmologists",
-            "url": "https://www.bangkokeyehospital.com/ophthalmologists",
-            "current_clicks": 77,
-            "prev_clicks": 0,
-            "growth": 77,
-            "current_pos": 8.0,
-            "prev_pos": 0
-        },
-        {
             "name": "Wiwan Sansanayudh",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/wiwan-sansanayudh",
-            "current_clicks": 73,
+            "current_clicks": 70,
             "prev_clicks": 56,
-            "growth": 17,
-            "current_pos": 5.5,
-            "prev_pos": 6.1
+            "growth": 14,
+            "current_pos": 5.4,
+            "prev_pos": 6.2
         },
         {
             "name": "Vivat Komolsuradej",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/vivat-komolsuradej",
             "current_clicks": 68,
-            "prev_clicks": 54,
-            "growth": 14,
+            "prev_clicks": 52,
+            "growth": 16,
             "current_pos": 6.7,
             "prev_pos": 5.7
         },
         {
             "name": "Bunyada Putthirangsiwong",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/bunyada-putthirangsiwong",
-            "current_clicks": 63,
+            "current_clicks": 64,
             "prev_clicks": 0,
-            "growth": 63,
-            "current_pos": 2.9,
+            "growth": 64,
+            "current_pos": 2.8,
             "prev_pos": 0
         },
         {
             "name": "Sakchai Chaikitja",
             "url": "https://www.bangkokeyehospital.com/ophthalmologists/sakchai-chaikitja",
-            "current_clicks": 52,
-            "prev_clicks": 5,
-            "growth": 47,
-            "current_pos": 5.1,
-            "prev_pos": 7.8
+            "current_clicks": 50,
+            "prev_clicks": 7,
+            "growth": 43,
+            "current_pos": 5.2,
+            "prev_pos": 7.3
         },
         {
             "name": "Dr Sarisa Tangkhunchaisaeng",
@@ -177,18 +177,18 @@
             "current_clicks": 47,
             "prev_clicks": 20,
             "growth": 27,
-            "current_pos": 4.6,
+            "current_pos": 4.7,
             "prev_pos": 4.0
         },
         {
-            "name": "Anun Vongthongsri",
-            "url": "https://www.bangkokeyehospital.com/en/ophthalmologists/anun-vongthongsri",
-            "current_clicks": 46,
-            "prev_clicks": 35,
-            "growth": 11,
-            "current_pos": 7.1,
-            "prev_pos": 9.5
+            "name": "Nantinee Vilainerun",
+            "url": "https://www.bangkokeyehospital.com/ophthalmologists/nantinee-vilainerun",
+            "current_clicks": 47,
+            "prev_clicks": 44,
+            "growth": 3,
+            "current_pos": 5.7,
+            "prev_pos": 5.1
         }
     ],
-    "lastUpdated": "19/12/2026 00:00"
+    "lastUpdated": "20/12/2026 00:00"
 }
